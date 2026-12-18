@@ -147,14 +147,13 @@ The URL slug is the article number, with no trailing slash.
 
 Only articles a non technical reader can understand and retell are also shared on WhatsApp, in Italian and in a single message, more direct than the LinkedIn post because the reader is already a contact and needs no persuading. The message reaches about forty of the owner's contacts, most of them not technical, and its purpose is to show the activity to the outside world and spark word of mouth, which only happens when a contact can retell the article in their own words. AI and work, business and organisation, concrete cases such as article 54 and the RetroTech series qualify, while deeply technical articles such as 58 (Dependabot) or 65 (Spring Modulith) stay on LinkedIn only. When preparing the promotion of a technical article, skip the WhatsApp message and say why.
 
-**Length** — around 100 words in total, split into three short blocks separated by blank lines, as in the LinkedIn post.
+**Length** — at most 5 lines in total, blank lines included, and at most 150 words (set by the owner on 2026-12-18): three blocks separated by blank lines.
 
 **Structure**
 
 1. One opening line announcing the article, closed by 👇 (`Nuovo articolo sul blog 👇`)
-2. A paragraph of 60-80 words that opens with the same idea as the LinkedIn post's opening, then explains in plain terms what the thing is and how it works, with no figures and no jargon left unexplained
-3. One line naming what else the reader will find inside, phrased as a reason to open it (`Nell'articolo c'è come l'ho configurato io e un paio di casi d'uso reali.`)
-4. The Italian link alone on the last line
+2. One paragraph of 60-100 words that opens with the same idea as the LinkedIn post's opening, then explains in plain terms what the thing is and how it works, with no figures and no jargon left unexplained, and closes with one sentence naming what else the reader will find inside, phrased as a reason to open it (`Nell'articolo c'è come l'ho configurato io e un paio di casi d'uso reali.`)
+3. The Italian link alone on the last line
 
 **Formatting** — only the Italian link, never the English one. No hashtags, no flags, no CTA formula. Attach the cover image `post-<number>.png` and put the whole text in the caption, so the preview does not depend on the link being scraped.
 
@@ -165,9 +164,7 @@ Only articles a non technical reader can understand and retell are also shared o
 ```
 Nuovo articolo sul blog 👇
 
-Paperclip non è l'ennesimo modello più potente, è un organigramma di agenti AI. Metti un CEO al vertice, sotto uno scrittore, un ingegnere, un editor, un designer, e il lavoro si delega lungo le linee di riporto come in un'azienda vera. Ogni agente ha un budget mensile e si ferma da solo quando lo esaurisce, e nei passaggi delicati aspetta la tua conferma prima di andare avanti.
-
-Nell'articolo c'è come l'ho configurato io e un paio di casi d'uso reali, dalla gelateria al campo da paddle.
+Paperclip non è l'ennesimo modello più potente, è un organigramma di agenti AI. Metti un CEO al vertice, sotto uno scrittore, un ingegnere, un editor, un designer, e il lavoro si delega lungo le linee di riporto come in un'azienda vera. Ogni agente ha un budget mensile e si ferma da solo quando lo esaurisce, e nei passaggi delicati aspetta la tua conferma prima di andare avanti. Nell'articolo c'è come l'ho configurato io e un paio di casi d'uso reali, dalla gelateria al campo da paddle.
 
 https://herohubs.it/it/posts/54
 ```
